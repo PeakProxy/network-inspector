@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Network inspector | PeakProxy</title>
+    <link rel="stylesheet" href="/style.css">
+    <script type="module" src="/app.mjs"></script>
+  </head>
+  <body>
+    <header>
+      <strong><svg width="26" height="22" viewBox="0 0 26 22" aria-hidden="true">
+        <path fill="currentColor" d="M0 20 11 1l4 7-2 4-2-4-7 12zM9 20 18 5l8 15h-4l-4-8-5 8z"/>
+      </svg>PeakProxy</strong>
+      <span>Local session</span>
+    </header>
+    <main>
+      <h1>Network inspector</h1>
+      <noscript>Enable JavaScript to run these checks.</noscript>
+      <div class="panel">
+        <section>
+          <div>
+            <h2>Public IP</h2>
+            <p>Ask ipify which address it sees for this device’s Node.js connection.</p>
+          </div>
+          <button type="button" data-check="ip">Check my IP</button>
+          <div role="status"></div>
+        </section>
+        <section>
+          <div>
+            <h2>HTTP headers</h2>
+            <p>See selected headers sent to this local server. Credentials and cookies stay hidden.</p>
+          </div>
+          <button type="button" data-check="headers">Inspect headers</button>
+          <div role="status"></div>
+        </section>
+        <section>
+          <div>
+            <h2>Browser fingerprint</h2>
+            <p>Review the settings this tab exposes. Results stay in the tab.</p>
+          </div>
+          <button type="button" data-check="browser">Inspect browser</button>
+          <div role="status"></div>
+        </section>
+        <section>
+          <div>
+            <h2>DNS and RDAP</h2>
+            <p>Send a public domain to Google Public DNS. For .com and .net root domains, Verisign also receives the name.</p>
+          </div>
+          <form autocomplete="off">
+            <input id="domain" type="text" aria-label="Public domain" placeholder="example.com" maxlength="253" spellcheck="false" autocapitalize="none" required>
+            <button type="submit" data-check="domain">Look up</button>
+          </form>
+          <div role="status"></div>
+        </section>
+      </div>
+      <button id="clear" type="button" hidden>Clear results</button>
+    </main>
+  </body>
+</html>

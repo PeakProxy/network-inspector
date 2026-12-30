@@ -1,0 +1,13 @@
+{
+  "name": "@peakproxy/network-inspector",
+  "version": "1.0.0",
+  "description": "Inspect your own IP, browser, request headers and domain records locally.",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.16.0" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test"
+  }
+}
